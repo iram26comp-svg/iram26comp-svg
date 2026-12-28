@@ -1,6 +1,4 @@
-Here's the whole README in blue (`1f6feb`):
 
-```markdown
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=1f6feb&height=220&section=header&text=Iram%20Tamboli&fontSize=55&fontColor=ffffff&desc=Learning%20by%20building&descAlignY=55&descSize=18" width="100%" alt="Iram Tamboli" />
 </p>
@@ -50,5 +48,5 @@ learning:
 <p align="center"><i>"Learning by building"</i></p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=1f6feb&height=120&section=footer" width="100%" alt="" />
-```
+
 
